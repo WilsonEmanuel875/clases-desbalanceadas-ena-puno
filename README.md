@@ -34,8 +34,8 @@ pero no detecta a nadie.
 
 ## Cómo reproducirlo (Windows, PowerShell o terminal de Positron)
 ```powershell
-git clone <URL_DEL_REPOSITORIO>
-cd <carpeta>
+git clone https://github.com/WilsonEmanuel875/clases-desbalanceadas-ena-puno.git
+cd clases-desbalanceadas-ena-puno
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
