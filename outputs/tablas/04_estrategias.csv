@@ -1,0 +1,6 @@
+,Exactitud,Exact. bal.,Precisión,Sensibilidad,F1,PR-AUC
+Base,0.936,0.5,0.0,0.0,0.0,0.161
+Pesos balanceados,0.645,0.636,0.107,0.626,0.183,0.155
+Submuestreo,0.605,0.639,0.103,0.678,0.179,0.133
+SMOTE,0.654,0.627,0.106,0.596,0.179,0.137
+Umbral ajustado,0.526,0.641,0.099,0.773,0.174,0.161
