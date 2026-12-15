@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+# Los módulos completos de la ENA (cientos de MB) no se suben; ver README
+datos_originales/
