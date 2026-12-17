@@ -1,0 +1,4 @@
+,Exactitud,Exact. bal.,Precisión,Sensibilidad,F1,PR-AUC,F1 desv. est.
+Base,0.936,0.5,0.0,0.0,0.0,0.161,0.0
+SMOTE,0.654,0.627,0.106,0.596,0.179,0.137,0.03
+ADASYN,0.651,0.632,0.106,0.61,0.181,0.14,0.029
